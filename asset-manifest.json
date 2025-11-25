@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/cho-cheolmin/mvreact/static/css/main.32e61399.css",
+    "main.js": "/cho-cheolmin/mvreact/static/js/main.62a0d81d.js",
+    "index.html": "/cho-cheolmin/mvreact/index.html",
+    "main.32e61399.css.map": "/cho-cheolmin/mvreact/static/css/main.32e61399.css.map",
+    "main.62a0d81d.js.map": "/cho-cheolmin/mvreact/static/js/main.62a0d81d.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.32e61399.css",
+    "static/js/main.62a0d81d.js"
+  ]
+}
